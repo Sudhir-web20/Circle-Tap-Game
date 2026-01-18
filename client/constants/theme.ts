@@ -1,30 +1,49 @@
 import { Platform } from "react-native";
 
-const tintColorLight = "#007AFF";
-const tintColorDark = "#0A84FF";
+export const GameColors = {
+  electricCyan: "#00F0FF",
+  neonPink: "#FF0080",
+  acidYellow: "#F0FF00",
+  vibrantOrange: "#FF6600",
+  laserPurple: "#9D00FF",
+};
+
+export const CIRCLE_COLORS = [
+  GameColors.electricCyan,
+  GameColors.neonPink,
+  GameColors.acidYellow,
+  GameColors.vibrantOrange,
+  GameColors.laserPurple,
+];
 
 export const Colors = {
   light: {
-    text: "#11181C",
-    buttonText: "#FFFFFF",
-    tabIconDefault: "#687076",
-    tabIconSelected: tintColorLight,
-    link: "#007AFF",
-    backgroundRoot: "#FFFFFF", // Elevation 0
-    backgroundDefault: "#F2F2F2", // Elevation 1
-    backgroundSecondary: "#E6E6E6", // Elevation 2
-    backgroundTertiary: "#D9D9D9", // Elevation 3
+    text: "#FFFFFF",
+    buttonText: "#0A0A0F",
+    tabIconDefault: "#8A8A9E",
+    tabIconSelected: "#00F0FF",
+    link: "#00F0FF",
+    backgroundRoot: "#0A0A0F",
+    backgroundDefault: "#1A1A24",
+    backgroundSecondary: "#252530",
+    backgroundTertiary: "#30303C",
+    success: "#00FF88",
+    danger: "#FF3366",
+    textSecondary: "#8A8A9E",
   },
   dark: {
-    text: "#ECEDEE",
-    buttonText: "#FFFFFF",
-    tabIconDefault: "#9BA1A6",
-    tabIconSelected: tintColorDark,
-    link: "#0A84FF",
-    backgroundRoot: "#1F2123", // Elevation 0
-    backgroundDefault: "#2A2C2E", // Elevation 1
-    backgroundSecondary: "#353739", // Elevation 2
-    backgroundTertiary: "#404244", // Elevation 3
+    text: "#FFFFFF",
+    buttonText: "#0A0A0F",
+    tabIconDefault: "#8A8A9E",
+    tabIconSelected: "#00F0FF",
+    link: "#00F0FF",
+    backgroundRoot: "#0A0A0F",
+    backgroundDefault: "#1A1A24",
+    backgroundSecondary: "#252530",
+    backgroundTertiary: "#30303C",
+    success: "#00FF88",
+    danger: "#FF3366",
+    textSecondary: "#8A8A9E",
   },
 };
 
@@ -39,7 +58,7 @@ export const Spacing = {
   "4xl": 40,
   "5xl": 48,
   inputHeight: 48,
-  buttonHeight: 52,
+  buttonHeight: 56,
 };
 
 export const BorderRadius = {
@@ -54,65 +73,73 @@ export const BorderRadius = {
 };
 
 export const Typography = {
+  display: {
+    fontSize: 48,
+    lineHeight: 56,
+    fontWeight: "700" as const,
+    fontFamily: "Montserrat_700Bold",
+  },
   h1: {
     fontSize: 32,
     lineHeight: 40,
     fontWeight: "700" as const,
+    fontFamily: "Montserrat_700Bold",
   },
   h2: {
     fontSize: 28,
     lineHeight: 36,
     fontWeight: "700" as const,
+    fontFamily: "Montserrat_700Bold",
   },
   h3: {
     fontSize: 24,
     lineHeight: 32,
     fontWeight: "600" as const,
+    fontFamily: "Montserrat_600SemiBold",
   },
   h4: {
     fontSize: 20,
     lineHeight: 28,
     fontWeight: "600" as const,
+    fontFamily: "Montserrat_600SemiBold",
   },
   body: {
     fontSize: 16,
     lineHeight: 24,
-    fontWeight: "400" as const,
+    fontWeight: "600" as const,
+    fontFamily: "Montserrat_600SemiBold",
   },
   small: {
     fontSize: 14,
     lineHeight: 20,
-    fontWeight: "400" as const,
+    fontWeight: "500" as const,
+    fontFamily: "Montserrat_500Medium",
   },
   link: {
     fontSize: 16,
     lineHeight: 24,
-    fontWeight: "400" as const,
+    fontWeight: "600" as const,
+    fontFamily: "Montserrat_600SemiBold",
   },
 };
 
 export const Fonts = Platform.select({
   ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: "system-ui",
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
+    sans: "Montserrat_400Regular",
     serif: "ui-serif",
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
     rounded: "ui-rounded",
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
     mono: "ui-monospace",
   },
   default: {
-    sans: "normal",
+    sans: "Montserrat_400Regular",
     serif: "serif",
     rounded: "normal",
     mono: "monospace",
   },
   web: {
-    sans: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
+    sans: "Montserrat_400Regular, system-ui, -apple-system, sans-serif",
     serif: "Georgia, 'Times New Roman', serif",
-    rounded:
-      "'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif",
-    mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
+    rounded: "Montserrat_400Regular, sans-serif",
+    mono: "monospace",
   },
 });
